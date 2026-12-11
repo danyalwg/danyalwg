@@ -92,8 +92,8 @@ Links:
 <table>
   <tr>
     <td width="50%">
-      <a href="https://github.com/danyalwg/VaultGallery">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=danyalwg&repo=VaultGallery&theme=github_dark&hide_border=true" alt="Vault Gallery" />
+      <a href="https://github.com/danyalwg/ASL_Inference">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=danyalwg&repo=ASL_Inference&theme=github_dark&hide_border=true" alt="ASL Inference" />
       </a>
     </td>
     <td width="50%">
