@@ -89,9 +89,19 @@ Links:
 
 ## Featured Projects
 
-### Radar, RF, and signals
-
 <table>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/danyalwg/VaultGallery">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=danyalwg&repo=VaultGallery&theme=github_dark&hide_border=true" alt="Vault Gallery" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/danyalwg/AutoViz-ML">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=danyalwg&repo=AutoViz-ML&theme=github_dark&hide_border=true" alt="AutoViz ML" />
+      </a>
+    </td>
+  </tr>
   <tr>
     <td width="50%">
       <a href="https://github.com/danyalwg/RadarVision-FFTRadNet-GUI">
@@ -99,49 +109,8 @@ Links:
       </a>
     </td>
     <td width="50%">
-      <a href="https://github.com/danyalwg/LFM-OFDM-Waveform-Analysis">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=danyalwg&repo=LFM-OFDM-Waveform-Analysis&theme=github_dark&hide_border=true" alt="LFM OFDM Waveform Analysis" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/danyalwg/PatchArray-2.4GHz-Antenna">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=danyalwg&repo=PatchArray-2.4GHz-Antenna&theme=github_dark&hide_border=true" alt="PatchArray 2.4GHz Antenna" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/danyalwg/MultiBand-GSM-Antenna-CST">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=danyalwg&repo=MultiBand-GSM-Antenna-CST&theme=github_dark&hide_border=true" alt="MultiBand GSM Antenna CST" />
-      </a>
-    </td>
-  </tr>
-</table>
-
-### AI, vision, and applied tools
-
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/danyalwg/AeroCom-RT-Fault-Analysis">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=danyalwg&repo=AeroCom-RT-Fault-Analysis&theme=github_dark&hide_border=true" alt="AeroCom RT Fault Analysis" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/danyalwg/RealTime-Drone-Video-Captioning">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=danyalwg&repo=RealTime-Drone-Video-Captioning&theme=github_dark&hide_border=true" alt="RealTime Drone Video Captioning" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://github.com/danyalwg/DL-Audio-Stego">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=danyalwg&repo=DL-Audio-Stego&theme=github_dark&hide_border=true" alt="DL Audio Stego" />
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/danyalwg/ASL_Inference">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=danyalwg&repo=ASL_Inference&theme=github_dark&hide_border=true" alt="ASL Inference" />
+      <a href="https://github.com/danyalwg/Camera-Auto-Brightness">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=danyalwg&repo=Camera-Auto-Brightness&theme=github_dark&hide_border=true" alt="Camera Auto Brightness" />
       </a>
     </td>
   </tr>
@@ -149,19 +118,31 @@ Links:
 
 ---
 
-## Selected Public Repositories
+## Public Repositories
 
 | Project | Focus |
 |---|---|
+| [VaultGallery](https://github.com/danyalwg/VaultGallery) | Local-first Android gallery with Secure Gallery, photo/video editing, and on-device intelligence |
+| [Camera-Auto-Brightness](https://github.com/danyalwg/Camera-Auto-Brightness) | Privacy-focused webcam adaptive brightness utility for Windows |
+| [AutoViz-ML](https://github.com/danyalwg/AutoViz-ML) | Automated visual analytics, chart recommendation, and insight generation for structured data |
+| [thesis-sim-optimizer](https://github.com/danyalwg/thesis-sim-optimizer) | Energy-aware heterogeneous cellular-network simulation and policy optimization |
 | [RadarVision-FFTRadNet-GUI](https://github.com/danyalwg/RadarVision-FFTRadNet-GUI) | PyQt6 app for RADIal/FFTRadNet radar object detection and visualization |
 | [PatchArray-2.4GHz-Antenna](https://github.com/danyalwg/PatchArray-2.4GHz-Antenna) | CST microstrip patch antenna design with simulated and measured S11 comparison |
 | [MultiBand-GSM-Antenna-CST](https://github.com/danyalwg/MultiBand-GSM-Antenna-CST) | CST multiband GSM printed antenna with S11, VSWR, gain, and radiation pattern documentation |
-| [AeroCom-RT-Fault-Analysis](https://github.com/danyalwg/AeroCom-RT-Fault-Analysis) | AI-based aeronautical radio telephony fault detection and runtime inference console |
-| [LFM-OFDM-Waveform-Analysis](https://github.com/danyalwg/LFM-OFDM-Waveform-Analysis) | Radar and communication waveform analysis |
+| [LFM-OFDM-Waveform-Analysis](https://github.com/danyalwg/LFM-OFDM-Waveform-Analysis) | LFM/OFDM waveform generation, analysis, visualization, and PlutoSDR transmission |
+| [PlutoQPSK-Project](https://github.com/danyalwg/PlutoQPSK-Project) | End-to-end QPSK communication experiments using ADALM-Pluto SDR |
 | [RealTime-Drone-Video-Captioning](https://github.com/danyalwg/RealTime-Drone-Video-Captioning) | Real-time UAV/drone video captioning |
 | [DL-Audio-Stego](https://github.com/danyalwg/DL-Audio-Stego) | Deep learning audio steganography |
-| [ASL_Inference](https://github.com/danyalwg/ASL_Inference) | American Sign Language inference |
+| [ASL_Inference](https://github.com/danyalwg/ASL_Inference) | I3D-based American Sign Language video inference with CLI and Streamlit interfaces |
+| [audio-denoise-anc-studio](https://github.com/danyalwg/audio-denoise-anc-studio) | PyQt audio denoising, signal analysis, and real-time microphone enhancement studio |
+| [Sentiment-Threat-Assessment-GUI](https://github.com/danyalwg/Sentiment-Threat-Assessment-GUI) | PyQt facial-emotion analysis and experimental threat-score visualization |
+| [Environmental_monitoring_system](https://github.com/danyalwg/Environmental_monitoring_system) | Sensor monitoring system with BME280, dust, gas, UV, LoRa, RTC, and SD-card logging modules |
+| [voron2.4_config](https://github.com/danyalwg/voron2.4_config) | Voron 2.4 Klipper printer configuration backup |
+| [control_lab_printer_backup](https://github.com/danyalwg/control_lab_printer_backup) | Klipper configuration backup for a control-lab printer |
+| [ubuntu_setup](https://github.com/danyalwg/ubuntu_setup) | Ubuntu setup instructions for AI and machine-learning development |
 | [Deep-Learning-Libraries-Auto-Install](https://github.com/danyalwg/Deep-Learning-Libraries-Auto-Install) | Ubuntu setup helper for computer vision and deep learning libraries |
+| [sublime_text_settings](https://github.com/danyalwg/sublime_text_settings) | Personal Sublime Text configuration reference |
+| [danyalwg](https://github.com/danyalwg/danyalwg) | Source repository for this public GitHub profile README |
 
 ---
 
